@@ -1,0 +1,155 @@
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: "Poppins", sans-serif;
+    color: #697077ff;
+    
+}
+.container
+{
+    background-color: #fafafa;
+    padding: 4rem;
+    
+
+}
+.txt{
+    width: 582px;
+    text-align: center;
+    margin: auto;
+}
+
+h1{
+    margin: 0;
+}
+
+.Reliable{
+    font-weight: 200;
+
+}
+.power{
+    color: #4c4e61ff;
+}
+.grid-container{
+    display: flex;
+    gap: 1.5em;
+}
+.lefri{
+    display: grid;
+    grid-template-columns: 250px;
+    grid-template-rows: 90px 180px;
+    gap: 1.5em;
+    
+
+}
+.grid1{
+
+    grid-row: 2/3;
+    
+    padding: 1.5em;
+    box-shadow: 0px 8px 10px rgba(4, 24, 177, 0.126);
+
+    background-color: white;
+    border-top: #45d3d3ff solid 3.5px;
+    border-radius: 6px;
+}
+.grid1 h3{
+    margin: 0;
+    font-weight: 500;
+}
+.grid1 p{
+    margin: 0;
+    font-size: 11px;
+    line-height: 1rem;
+}
+.grid1 img{
+    max-width: 50px;
+    width: 100%;
+    padding-top: 1em;
+    float: right;
+}
+.grid2{
+    display: grid;
+    grid-template-columns: 250px;
+    grid-template-rows: 180px 180px;
+    gap: 1.5em;    
+    
+}
+.first{
+    /* grid-row: 1/2; */
+    box-shadow: 0px 8px 10px rgba(4, 24, 177, 0.126);
+    border-top: #e25757ff solid 3.5px;
+    border-radius: 6px;
+     padding: 1.5em;
+    /* padding-top: 1em; */
+    border-radius: 6px;
+    background-color: white;
+}
+.first h3{
+    margin: 0;
+    font-weight: 500;
+}
+.first p{
+    margin: 0;
+    font-size: 10px;
+    line-height: 1rem;
+}
+.first img{
+    max-width: 50px;
+    width: 100%;
+    padding-top: 1em;
+    float: right;
+}
+.second{
+
+    border-top: #fcaf4aff solid 3.5px;
+    border-radius: 6px;
+     padding: 1.5em;
+    border-radius: 6px;
+    background-color: white;
+    box-shadow: 0px 8px 10px rgba(4, 24, 177, 0.126);
+}
+.second h3{
+    margin: 0;
+    font-weight: 500;
+}
+.second p{
+    margin: 0;
+    font-size: 10px;
+    line-height: 1rem;
+}
+.second img{
+    max-width: 50px;
+    width: 100%;
+    padding-top: 1em;
+    float: right;
+}
+
+
+.grid3{
+
+    grid-row: 2/3;
+    box-shadow: 0px 8px 10px rgba(4, 24, 177, 0.126);
+    padding: 1.5em;
+
+    background-color: white;
+    border-top: #549ef2ff solid 3.5px;
+    border-radius: 6px;
+}
+.grid3 h3{
+    margin: 0;
+    font-weight: 500;
+}
+.grid3 p{
+    margin: 0;
+    font-size: 11px;
+    line-height: 1rem;
+}
+.grid3 img{
+    max-width: 50px;
+    width: 100%;
+    padding-top: 1em;
+    float: right;
+}
